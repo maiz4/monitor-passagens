@@ -1,0 +1,74 @@
+{
+  "recife": {
+    "displayName": "Recife",
+    "uf": "PE",
+    "progresso": "recife-rodoviaria-pe",
+    "clickbus": "recife-pe",
+    "buson": "recife-pe",
+    "blablacar": "recife"
+  },
+  "joao pessoa": {
+    "displayName": "João Pessoa",
+    "uf": "PB",
+    "progresso": "joao-pessoa-pb",
+    "clickbus": "joao-pessoa-pb",
+    "buson": "joao-pessoa-pb",
+    "blablacar": "joao-pessoa"
+  },
+  "ouricuri": {
+    "displayName": "Ouricuri",
+    "uf": "PE",
+    "progresso": "ouricuri-pe",
+    "clickbus": "ouricuri-pe",
+    "buson": "ouricuri-pe",
+    "blablacar": "ouricuri"
+  },
+  "natal": {
+    "displayName": "Natal",
+    "uf": "RN",
+    "progresso": "natal-rn",
+    "clickbus": "natal-rn",
+    "buson": "natal-rn",
+    "blablacar": "natal"
+  },
+  "petrolina": {
+    "displayName": "Petrolina",
+    "uf": "PE",
+    "progresso": "petrolina-pe",
+    "clickbus": "petrolina-pe",
+    "buson": "petrolina-pe",
+    "blablacar": "petrolina"
+  },
+  "caruaru": {
+    "displayName": "Caruaru",
+    "uf": "PE",
+    "progresso": "caruaru-pe",
+    "clickbus": "caruaru-pe",
+    "buson": "caruaru-pe",
+    "blablacar": "caruaru"
+  },
+  "maceio": {
+    "displayName": "Maceió",
+    "uf": "AL",
+    "progresso": "maceio-al",
+    "clickbus": "maceio-al",
+    "buson": "maceio-al",
+    "blablacar": "maceio"
+  },
+  "fortaleza": {
+    "displayName": "Fortaleza",
+    "uf": "CE",
+    "progresso": "fortaleza-ce",
+    "clickbus": "fortaleza-ce",
+    "buson": "fortaleza-ce",
+    "blablacar": "fortaleza"
+  },
+  "salvador": {
+    "displayName": "Salvador",
+    "uf": "BA",
+    "progresso": "salvador-ba",
+    "clickbus": "salvador-ba",
+    "buson": "salvador-ba",
+    "blablacar": "salvador"
+  }
+}

@@ -1,0 +1,252 @@
+{
+  "lastRunAt": "2026-12-04T18:54:22.286Z",
+  "mode": "demo",
+  "targetsStatus": {
+    "recife-joao-pessoa-2027-01-30": {
+      "targetId": "recife-joao-pessoa-2027-01-30",
+      "origin": "Recife",
+      "destination": "João Pessoa",
+      "date": "2027-01-30",
+      "status": "available",
+      "tripsCount": 2,
+      "trips": [
+        {
+          "tripKey": "recife-joao-pessoa-2027-01-30__2027-01-30__08:00",
+          "date": "2027-01-30",
+          "departureTime": "08:00",
+          "arrivalTime": "10:15",
+          "company": "Progresso",
+          "busClass": "Convencional",
+          "price": 54.9,
+          "availableSeats": 40,
+          "origin": "Recife",
+          "destination": "João Pessoa"
+        },
+        {
+          "tripKey": "recife-joao-pessoa-2027-01-30__2027-01-30__21:15",
+          "date": "2027-01-30",
+          "departureTime": "21:15",
+          "arrivalTime": "23:25",
+          "company": "Progresso",
+          "busClass": "Executivo",
+          "price": 68.5,
+          "availableSeats": 34,
+          "origin": "Recife",
+          "destination": "João Pessoa"
+        }
+      ],
+      "links": {
+        "progresso": "https://www.maisprogresso.com.br/passagem-de-onibus/recife-rodoviaria-pe/joao-pessoa-pb/?ida=2027-01-30",
+        "clickbus": "https://www.clickbus.com.br/onibus/recife-pe-joao-pessoa-pb?departureDate=2027-01-30",
+        "buson": "https://www.buson.com.br/passagem-de-onibus/recife-pe/joao-pessoa-pb?ida=2027-01-30",
+        "blablacar": "https://www.blablacar.com.br/bus/routes/recife/joao-pessoa?date=2027-01-30"
+      },
+      "lastCheckedAt": "2026-12-04T18:54:22.286Z",
+      "lastAlertAt": "2026-12-04T18:34:12.003Z"
+    },
+    "recife-natal-2027-02-12": {
+      "targetId": "recife-natal-2027-02-12",
+      "origin": "Recife",
+      "destination": "Natal",
+      "date": "2027-02-12",
+      "status": "waiting",
+      "tripsCount": 0,
+      "trips": [],
+      "links": {
+        "progresso": "https://www.maisprogresso.com.br/passagem-de-onibus/recife-rodoviaria-pe/natal-rn/?ida=2027-02-12",
+        "clickbus": "https://www.clickbus.com.br/onibus/recife-pe-natal-rn?departureDate=2027-02-12",
+        "buson": "https://www.buson.com.br/passagem-de-onibus/recife-pe/natal-rn?ida=2027-02-12",
+        "blablacar": "https://www.blablacar.com.br/bus/routes/recife/natal?date=2027-02-12"
+      },
+      "lastCheckedAt": "2026-12-04T18:54:22.286Z",
+      "lastAlertAt": null
+    },
+    "petrolina-recife-2027-01-25": {
+      "targetId": "petrolina-recife-2027-01-25",
+      "origin": "Petrolina",
+      "destination": "Recife",
+      "date": "2027-01-25",
+      "status": "available",
+      "tripsCount": 1,
+      "trips": [
+        {
+          "tripKey": "petrolina-recife-2027-01-25__2027-01-25__19:30",
+          "date": "2027-01-25",
+          "departureTime": "19:30",
+          "arrivalTime": "05:45",
+          "company": "Progresso",
+          "busClass": "Executivo",
+          "price": 189.9,
+          "availableSeats": 38,
+          "origin": "Petrolina",
+          "destination": "Recife"
+        }
+      ],
+      "links": {
+        "clickbus": "https://www.clickbus.com.br/onibus/petrolina-pe-recife-pe?departureDate=2027-01-25",
+        "buson": "https://www.buson.com.br/passagem-de-onibus/petrolina-pe/recife-pe?ida=2027-01-25",
+        "blablacar": "https://www.blablacar.com.br/bus/routes/petrolina/recife?date=2027-01-25"
+      },
+      "lastCheckedAt": "2026-12-04T18:36:53.739Z",
+      "lastAlertAt": "2026-12-04T18:34:12.003Z"
+    },
+    "joao-pessoa-ouricuri-2027-01-30": {
+      "targetId": "joao-pessoa-ouricuri-2027-01-30",
+      "origin": "João Pessoa",
+      "destination": "Ouricuri",
+      "date": "2027-01-30",
+      "status": "available",
+      "tripsCount": 2,
+      "trips": [
+        {
+          "tripKey": "joao-pessoa-ouricuri-2027-01-30__2027-01-30__08:00",
+          "date": "2027-01-30",
+          "departureTime": "08:00",
+          "arrivalTime": "10:15",
+          "company": "Progresso",
+          "busClass": "Convencional",
+          "price": 54.9,
+          "availableSeats": 40,
+          "origin": "João Pessoa",
+          "destination": "Ouricuri"
+        },
+        {
+          "tripKey": "joao-pessoa-ouricuri-2027-01-30__2027-01-30__21:15",
+          "date": "2027-01-30",
+          "departureTime": "21:15",
+          "arrivalTime": "23:25",
+          "company": "Progresso",
+          "busClass": "Executivo",
+          "price": 68.5,
+          "availableSeats": 34,
+          "origin": "João Pessoa",
+          "destination": "Ouricuri"
+        }
+      ],
+      "links": {
+        "progresso": "https://www.maisprogresso.com.br/passagem-de-onibus/joao-pessoa-pb/ouricuri-pe/?ida=2027-01-30",
+        "clickbus": "https://www.clickbus.com.br/onibus/joao-pessoa-pb-ouricuri-pe?departureDate=2027-01-30",
+        "buson": "https://www.buson.com.br/passagem-de-onibus/joao-pessoa-pb/ouricuri-pe?ida=2027-01-30",
+        "blablacar": "https://www.blablacar.com.br/bus/routes/joao-pessoa/ouricuri?date=2027-01-30"
+      },
+      "lastCheckedAt": "2026-12-04T18:54:22.286Z",
+      "lastAlertAt": "2026-12-04T18:54:22.286Z"
+    }
+  },
+  "runs": [
+    {
+      "runAt": "2026-12-04T18:54:22.286Z",
+      "mode": "demo",
+      "checkedCount": 3,
+      "alertsSent": 0,
+      "results": [
+        {
+          "targetId": "joao-pessoa-ouricuri-2027-01-30",
+          "route": "João Pessoa → Ouricuri",
+          "date": "2027-01-30",
+          "status": "available",
+          "tripsFound": 2,
+          "newTripsDetected": 2,
+          "externalAlertSent": false,
+          "checkedAt": "2026-12-04T18:54:22.286Z"
+        },
+        {
+          "targetId": "recife-joao-pessoa-2027-01-30",
+          "route": "Recife → João Pessoa",
+          "date": "2027-01-30",
+          "status": "available",
+          "tripsFound": 2,
+          "newTripsDetected": 0,
+          "externalAlertSent": false,
+          "checkedAt": "2026-12-04T18:54:22.286Z"
+        },
+        {
+          "targetId": "recife-natal-2027-02-12",
+          "route": "Recife → Natal",
+          "date": "2027-02-12",
+          "status": "waiting",
+          "tripsFound": 0,
+          "newTripsDetected": 0,
+          "externalAlertSent": false,
+          "checkedAt": "2026-12-04T18:54:22.286Z"
+        }
+      ]
+    },
+    {
+      "runAt": "2026-12-04T18:36:53.739Z",
+      "mode": "demo",
+      "checkedCount": 3,
+      "alertsSent": 0,
+      "results": [
+        {
+          "targetId": "recife-joao-pessoa-2027-01-30",
+          "route": "Recife → João Pessoa",
+          "date": "2027-01-30",
+          "status": "available",
+          "tripsFound": 2,
+          "newTripsDetected": 0,
+          "externalAlertSent": false,
+          "checkedAt": "2026-12-04T18:36:53.739Z"
+        },
+        {
+          "targetId": "recife-natal-2027-02-12",
+          "route": "Recife → Natal",
+          "date": "2027-02-12",
+          "status": "waiting",
+          "tripsFound": 0,
+          "newTripsDetected": 0,
+          "externalAlertSent": false,
+          "checkedAt": "2026-12-04T18:36:53.739Z"
+        },
+        {
+          "targetId": "petrolina-recife-2027-01-25",
+          "route": "Petrolina → Recife",
+          "date": "2027-01-25",
+          "status": "available",
+          "tripsFound": 1,
+          "newTripsDetected": 0,
+          "externalAlertSent": false,
+          "checkedAt": "2026-12-04T18:36:53.739Z"
+        }
+      ]
+    },
+    {
+      "runAt": "2026-12-04T18:34:12.003Z",
+      "mode": "demo",
+      "checkedCount": 3,
+      "alertsSent": 0,
+      "results": [
+        {
+          "targetId": "recife-joao-pessoa-2027-01-30",
+          "route": "Recife → João Pessoa",
+          "date": "2027-01-30",
+          "status": "available",
+          "tripsFound": 2,
+          "newTripsDetected": 2,
+          "externalAlertSent": false,
+          "checkedAt": "2026-12-04T18:34:12.003Z"
+        },
+        {
+          "targetId": "recife-natal-2027-02-12",
+          "route": "Recife → Natal",
+          "date": "2027-02-12",
+          "status": "waiting",
+          "tripsFound": 0,
+          "newTripsDetected": 0,
+          "externalAlertSent": false,
+          "checkedAt": "2026-12-04T18:34:12.003Z"
+        },
+        {
+          "targetId": "petrolina-recife-2027-01-25",
+          "route": "Petrolina → Recife",
+          "date": "2027-01-25",
+          "status": "available",
+          "tripsFound": 1,
+          "newTripsDetected": 1,
+          "externalAlertSent": false,
+          "checkedAt": "2026-12-04T18:34:12.003Z"
+        }
+      ]
+    }
+  ]
+}

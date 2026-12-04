@@ -1,0 +1,55 @@
+{
+  "updatedAt": "2026-12-04T18:54:22.286Z",
+  "notifiedTrips": {
+    "recife-joao-pessoa-2027-01-30__2027-01-30__08:00": {
+      "tripKey": "recife-joao-pessoa-2027-01-30__2027-01-30__08:00",
+      "targetId": "recife-joao-pessoa-2027-01-30",
+      "route": "Recife → João Pessoa",
+      "date": "2027-01-30",
+      "departureTime": "08:00",
+      "company": "Progresso",
+      "notifiedAt": "2026-12-04T18:34:12.003Z",
+      "externalSent": false
+    },
+    "recife-joao-pessoa-2027-01-30__2027-01-30__21:15": {
+      "tripKey": "recife-joao-pessoa-2027-01-30__2027-01-30__21:15",
+      "targetId": "recife-joao-pessoa-2027-01-30",
+      "route": "Recife → João Pessoa",
+      "date": "2027-01-30",
+      "departureTime": "21:15",
+      "company": "Progresso",
+      "notifiedAt": "2026-12-04T18:34:12.003Z",
+      "externalSent": false
+    },
+    "petrolina-recife-2027-01-25__2027-01-25__19:30": {
+      "tripKey": "petrolina-recife-2027-01-25__2027-01-25__19:30",
+      "targetId": "petrolina-recife-2027-01-25",
+      "route": "Petrolina → Recife",
+      "date": "2027-01-25",
+      "departureTime": "19:30",
+      "company": "Progresso",
+      "notifiedAt": "2026-12-04T18:34:12.003Z",
+      "externalSent": false
+    },
+    "joao-pessoa-ouricuri-2027-01-30__2027-01-30__08:00": {
+      "tripKey": "joao-pessoa-ouricuri-2027-01-30__2027-01-30__08:00",
+      "targetId": "joao-pessoa-ouricuri-2027-01-30",
+      "route": "João Pessoa → Ouricuri",
+      "date": "2027-01-30",
+      "departureTime": "08:00",
+      "company": "Progresso",
+      "notifiedAt": "2026-12-04T18:54:22.286Z",
+      "externalSent": false
+    },
+    "joao-pessoa-ouricuri-2027-01-30__2027-01-30__21:15": {
+      "tripKey": "joao-pessoa-ouricuri-2027-01-30__2027-01-30__21:15",
+      "targetId": "joao-pessoa-ouricuri-2027-01-30",
+      "route": "João Pessoa → Ouricuri",
+      "date": "2027-01-30",
+      "departureTime": "21:15",
+      "company": "Progresso",
+      "notifiedAt": "2026-12-04T18:54:22.286Z",
+      "externalSent": false
+    }
+  }
+}
