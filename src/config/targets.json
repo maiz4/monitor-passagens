@@ -1,0 +1,38 @@
+{
+  "updatedAt": "2026-12-04T15:52:00-03:00",
+  "targets": [
+    {
+      "id": "joao-pessoa-ouricuri-2027-01-30",
+      "origin": "João Pessoa",
+      "destination": "Ouricuri",
+      "progressoOriginSlug": "joao-pessoa-pb",
+      "progressoDestinationSlug": "ouricuri-pe",
+      "date": "2027-01-30",
+      "companyHint": "Progresso",
+      "active": true,
+      "createdAt": "2026-12-04T15:52:00-03:00"
+    },
+    {
+      "id": "recife-joao-pessoa-2027-01-30",
+      "origin": "Recife",
+      "destination": "João Pessoa",
+      "progressoOriginSlug": "recife-rodoviaria-pe",
+      "progressoDestinationSlug": "joao-pessoa-pb",
+      "date": "2027-01-30",
+      "companyHint": "Progresso",
+      "active": true,
+      "createdAt": "2026-12-04T15:30:00-03:00"
+    },
+    {
+      "id": "recife-natal-2027-02-12",
+      "origin": "Recife",
+      "destination": "Natal",
+      "progressoOriginSlug": "recife-rodoviaria-pe",
+      "progressoDestinationSlug": "natal-rn",
+      "date": "2027-02-12",
+      "companyHint": "Progresso",
+      "active": true,
+      "createdAt": "2026-12-04T15:30:00-03:00"
+    }
+  ]
+}

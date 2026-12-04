@@ -1,0 +1,25 @@
+{
+  "name": "monitor-passagens-id-jovem",
+  "version": "1.0.0",
+  "description": "Monitor de disponibilidade de passagens de ônibus para aproveitamento do benefício ID Jovem (100% / 50%).",
+  "type": "module",
+  "scripts": {
+    "monitor": "node src/index.js",
+    "monitor:demo": "node src/index.js --demo",
+    "test": "node --test tests/*.test.js",
+    "web:dev": "npm --prefix web run dev",
+    "web:build": "npm --prefix web run build"
+  },
+  "keywords": [
+    "id-jovem",
+    "passagens",
+    "onibus",
+    "monitoramento",
+    "github-actions",
+    "react"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
