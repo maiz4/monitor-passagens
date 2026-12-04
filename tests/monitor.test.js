@@ -21,12 +21,14 @@ test('linkBuilder normalizes accents and uses city-slugs with safe fallback', ()
   const slugs = {
     recife: {
       progresso: 'recife-rodoviaria-pe',
+      progressoId: 2,
       clickbus: 'recife-pe',
       buson: 'recife-pe',
       blablacar: 'recife'
     },
     'joao pessoa': {
       progresso: 'joao-pessoa-pb',
+      progressoId: 3,
       clickbus: 'joao-pessoa-pb',
       buson: 'joao-pessoa-pb',
       blablacar: 'joao-pessoa'
@@ -40,7 +42,7 @@ test('linkBuilder normalizes accents and uses city-slugs with safe fallback', ()
 
   assert.equal(
     links.progresso,
-    'https://www.maisprogresso.com.br/passagem-de-onibus/recife-rodoviaria-pe/joao-pessoa-pb/?ida=2027-01-30'
+    'https://maisprogresso.com.br/passagem-de-onibus/?origem=2&destino=3&ida=30%2F01%2F2027&volta='
   );
   assert.equal(
     links.clickbus,

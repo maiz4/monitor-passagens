@@ -41,20 +41,48 @@ export function resolveCitySlug(cityName, platform, citySlugsMap = {}) {
 }
 
 /**
+ * Resolves the Progresso numeric station ID for a city, if mapped.
+ * @param {string} cityName
+ * @param {Record<string, { progressoId?: number }>} citySlugsMap
+ * @returns {number | null}
+ */
+export function resolveProgressoStationId(cityName, citySlugsMap = {}) {
+  const key = normalizeCityKey(cityName);
+  const id = citySlugsMap[key]?.progressoId;
+  return typeof id === 'number' ? id : null;
+}
+
+function formatDateBR(isoDate) {
+  const parts = String(isoDate || '').split('-');
+  if (parts.length !== 3) return String(isoDate || '');
+  return `${parts[2]}/${parts[1]}/${parts[0]}`;
+}
+
+/**
  * Builds direct purchase URLs for Progresso, ClickBus, Buson, and BlaBlaCar
- * pre-filled with origin, destination, and target date (YYYY-MM-DD).
- * @param {{ origin: string, destination: string, date: string, progressoOriginSlug?: string, progressoDestinationSlug?: string }} target
- * @param {Record<string, Record<string, string>>} citySlugsMap
+ * pre-filled with origin, destination, and target date.
+ * @param {{ origin: string, destination: string, date: string, progressoOriginSlug?: string, progressoDestinationSlug?: string, progressoOriginId?: number, progressoDestinationId?: number }} target
+ * @param {Record<string, Record<string, string | number>>} citySlugsMap
  * @returns {{ progresso: string, clickbus: string, buson: string, blablacar: string }}
  */
 export function buildPlatformLinks(target, citySlugsMap = {}) {
   const { origin, destination, date } = target;
   const encodedDate = encodeURIComponent(date);
+  const encodedDateBR = encodeURIComponent(formatDateBR(date));
+
+  const progOriginId = target.progressoOriginId || resolveProgressoStationId(origin, citySlugsMap);
+  const progDestId =
+    target.progressoDestinationId || resolveProgressoStationId(destination, citySlugsMap);
 
   const progOrigin =
     target.progressoOriginSlug || resolveCitySlug(origin, 'progresso', citySlugsMap);
   const progDest =
     target.progressoDestinationSlug || resolveCitySlug(destination, 'progresso', citySlugsMap);
+
+  const progressoUrl =
+    progOriginId && progDestId
+      ? `https://maisprogresso.com.br/passagem-de-onibus/?origem=${progOriginId}&destino=${progDestId}&ida=${encodedDateBR}&volta=`
+      : `https://maisprogresso.com.br/passagem-de-onibus/${progOrigin}/${progDest}/`;
 
   const cbOrigin = resolveCitySlug(origin, 'clickbus', citySlugsMap);
   const cbDest = resolveCitySlug(destination, 'clickbus', citySlugsMap);
@@ -66,7 +94,7 @@ export function buildPlatformLinks(target, citySlugsMap = {}) {
   const bbcDest = resolveCitySlug(destination, 'blablacar', citySlugsMap);
 
   return {
-    progresso: `https://www.maisprogresso.com.br/passagem-de-onibus/${progOrigin}/${progDest}/?ida=${encodedDate}`,
+    progresso: progressoUrl,
     clickbus: `https://www.clickbus.com.br/onibus/${cbOrigin}-${cbDest}?departureDate=${encodedDate}`,
     buson: `https://www.buson.com.br/passagem-de-onibus/${busonOrigin}/${busonDest}?ida=${encodedDate}`,
     blablacar: `https://www.blablacar.com.br/bus/routes/${bbcOrigin}/${bbcDest}?date=${encodedDate}`

@@ -3,6 +3,7 @@
     "displayName": "Recife",
     "uf": "PE",
     "progresso": "recife-rodoviaria-pe",
+    "progressoId": 2,
     "clickbus": "recife-pe",
     "buson": "recife-pe",
     "blablacar": "recife"
@@ -11,6 +12,7 @@
     "displayName": "João Pessoa",
     "uf": "PB",
     "progresso": "joao-pessoa-pb",
+    "progressoId": 3,
     "clickbus": "joao-pessoa-pb",
     "buson": "joao-pessoa-pb",
     "blablacar": "joao-pessoa"
@@ -19,6 +21,7 @@
     "displayName": "Ouricuri",
     "uf": "PE",
     "progresso": "ouricuri-pe",
+    "progressoId": 2157,
     "clickbus": "ouricuri-pe",
     "buson": "ouricuri-pe",
     "blablacar": "ouricuri"
@@ -27,6 +30,7 @@
     "displayName": "Natal",
     "uf": "RN",
     "progresso": "natal-rn",
+    "progressoId": 4,
     "clickbus": "natal-rn",
     "buson": "natal-rn",
     "blablacar": "natal"
@@ -35,6 +39,7 @@
     "displayName": "Petrolina",
     "uf": "PE",
     "progresso": "petrolina-pe",
+    "progressoId": 12,
     "clickbus": "petrolina-pe",
     "buson": "petrolina-pe",
     "blablacar": "petrolina"
@@ -43,6 +48,7 @@
     "displayName": "Caruaru",
     "uf": "PE",
     "progresso": "caruaru-pe",
+    "progressoId": 11,
     "clickbus": "caruaru-pe",
     "buson": "caruaru-pe",
     "blablacar": "caruaru"
@@ -67,6 +73,7 @@
     "displayName": "Salvador",
     "uf": "BA",
     "progresso": "salvador-ba",
+    "progressoId": 5,
     "clickbus": "salvador-ba",
     "buson": "salvador-ba",
     "blablacar": "salvador"

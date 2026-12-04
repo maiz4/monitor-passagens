@@ -36,7 +36,7 @@
         }
       ],
       "links": {
-        "progresso": "https://www.maisprogresso.com.br/passagem-de-onibus/recife-rodoviaria-pe/joao-pessoa-pb/?ida=2027-01-30",
+        "progresso": "https://maisprogresso.com.br/passagem-de-onibus/?origem=2&destino=3&ida=30%2F01%2F2027&volta=",
         "clickbus": "https://www.clickbus.com.br/onibus/recife-pe-joao-pessoa-pb?departureDate=2027-01-30",
         "buson": "https://www.buson.com.br/passagem-de-onibus/recife-pe/joao-pessoa-pb?ida=2027-01-30",
         "blablacar": "https://www.blablacar.com.br/bus/routes/recife/joao-pessoa?date=2027-01-30"
@@ -54,7 +54,7 @@
       "tripsCount": 0,
       "trips": [],
       "links": {
-        "progresso": "https://www.maisprogresso.com.br/passagem-de-onibus/recife-rodoviaria-pe/natal-rn/?ida=2027-02-12",
+        "progresso": "https://maisprogresso.com.br/passagem-de-onibus/?origem=2&destino=4&ida=12%2F02%2F2027&volta=",
         "clickbus": "https://www.clickbus.com.br/onibus/recife-pe-natal-rn?departureDate=2027-02-12",
         "buson": "https://www.buson.com.br/passagem-de-onibus/recife-pe/natal-rn?ida=2027-02-12",
         "blablacar": "https://www.blablacar.com.br/bus/routes/recife/natal?date=2027-02-12"
@@ -126,7 +126,7 @@
         }
       ],
       "links": {
-        "progresso": "https://www.maisprogresso.com.br/passagem-de-onibus/joao-pessoa-pb/ouricuri-pe/?ida=2027-01-30",
+        "progresso": "https://maisprogresso.com.br/passagem-de-onibus/?origem=3&destino=2157&ida=30%2F01%2F2027&volta=",
         "clickbus": "https://www.clickbus.com.br/onibus/joao-pessoa-pb-ouricuri-pe?departureDate=2027-01-30",
         "buson": "https://www.buson.com.br/passagem-de-onibus/joao-pessoa-pb/ouricuri-pe?ida=2027-01-30",
         "blablacar": "https://www.blablacar.com.br/bus/routes/joao-pessoa/ouricuri?date=2027-01-30"
