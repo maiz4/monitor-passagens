@@ -1,5 +1,5 @@
 {
-  "lastRunAt": "2026-12-06T01:07:01.447Z",
+  "lastRunAt": "2026-12-06T09:17:12.007Z",
   "mode": "live",
   "targetsStatus": {
     "recife-joao-pessoa-2027-01-30": {
@@ -41,7 +41,7 @@
         "buson": "https://www.buson.com.br/passagem-de-onibus/recife-pe/joao-pessoa-pb?ida=2027-01-30",
         "blablacar": "https://www.blablacar.com.br/bus/routes/recife/joao-pessoa?date=2027-01-30"
       },
-      "lastCheckedAt": "2026-12-06T01:07:01.447Z",
+      "lastCheckedAt": "2026-12-06T09:17:12.007Z",
       "lastAlertAt": "2026-12-04T18:34:12.003Z",
       "lastError": "Falha no Playwright ao consultar https://www.maisprogresso.com.br/passagem-de-onibus/recife-rodoviaria-pe/joao-pessoa-pb/?ida=2027-01-30: page.goto: Timeout 15000ms exceeded.\nCall log:\n  - navigating to \"https://www.maisprogresso.com.br/passagem-de-onibus/recife-rodoviaria-pe/joao-pessoa-pb/?ida=2027-01-30\", waiting until \"networkidle\"\n"
     },
@@ -59,7 +59,7 @@
         "buson": "https://www.buson.com.br/passagem-de-onibus/recife-pe/natal-rn?ida=2027-02-12",
         "blablacar": "https://www.blablacar.com.br/bus/routes/recife/natal?date=2027-02-12"
       },
-      "lastCheckedAt": "2026-12-06T01:07:01.447Z",
+      "lastCheckedAt": "2026-12-06T09:17:12.007Z",
       "lastAlertAt": null,
       "lastError": "Falha no Playwright ao consultar https://www.maisprogresso.com.br/passagem-de-onibus/recife-rodoviaria-pe/natal-rn/?ida=2027-02-12: page.goto: Timeout 15000ms exceeded.\nCall log:\n  - navigating to \"https://www.maisprogresso.com.br/passagem-de-onibus/recife-rodoviaria-pe/natal-rn/?ida=2027-02-12\", waiting until \"networkidle\"\n"
     },
@@ -131,12 +131,44 @@
         "buson": "https://www.buson.com.br/passagem-de-onibus/joao-pessoa-pb/ouricuri-pe?ida=2027-01-30",
         "blablacar": "https://www.blablacar.com.br/bus/routes/joao-pessoa/ouricuri?date=2027-01-30"
       },
-      "lastCheckedAt": "2026-12-06T01:07:01.447Z",
+      "lastCheckedAt": "2026-12-06T09:17:12.007Z",
       "lastAlertAt": "2026-12-04T18:54:22.286Z",
       "lastError": "Falha no Playwright ao consultar https://www.maisprogresso.com.br/passagem-de-onibus/joao-pessoa-pb/ouricuri-pe/?ida=2027-01-30: page.goto: Timeout 15000ms exceeded.\nCall log:\n  - navigating to \"https://www.maisprogresso.com.br/passagem-de-onibus/joao-pessoa-pb/ouricuri-pe/?ida=2027-01-30\", waiting until \"networkidle\"\n"
     }
   },
   "runs": [
+    {
+      "runAt": "2026-12-06T09:17:12.007Z",
+      "mode": "live",
+      "checkedCount": 3,
+      "alertsSent": 0,
+      "results": [
+        {
+          "targetId": "joao-pessoa-ouricuri-2027-01-30",
+          "route": "João Pessoa → Ouricuri",
+          "date": "2027-01-30",
+          "status": "error",
+          "error": "Falha no Playwright ao consultar https://www.maisprogresso.com.br/passagem-de-onibus/joao-pessoa-pb/ouricuri-pe/?ida=2027-01-30: page.goto: Timeout 15000ms exceeded.\nCall log:\n  - navigating to \"https://www.maisprogresso.com.br/passagem-de-onibus/joao-pessoa-pb/ouricuri-pe/?ida=2027-01-30\", waiting until \"networkidle\"\n",
+          "checkedAt": "2026-12-06T09:17:12.007Z"
+        },
+        {
+          "targetId": "recife-joao-pessoa-2027-01-30",
+          "route": "Recife → João Pessoa",
+          "date": "2027-01-30",
+          "status": "error",
+          "error": "Falha no Playwright ao consultar https://www.maisprogresso.com.br/passagem-de-onibus/recife-rodoviaria-pe/joao-pessoa-pb/?ida=2027-01-30: page.goto: Timeout 15000ms exceeded.\nCall log:\n  - navigating to \"https://www.maisprogresso.com.br/passagem-de-onibus/recife-rodoviaria-pe/joao-pessoa-pb/?ida=2027-01-30\", waiting until \"networkidle\"\n",
+          "checkedAt": "2026-12-06T09:17:12.007Z"
+        },
+        {
+          "targetId": "recife-natal-2027-02-12",
+          "route": "Recife → Natal",
+          "date": "2027-02-12",
+          "status": "error",
+          "error": "Falha no Playwright ao consultar https://www.maisprogresso.com.br/passagem-de-onibus/recife-rodoviaria-pe/natal-rn/?ida=2027-02-12: page.goto: Timeout 15000ms exceeded.\nCall log:\n  - navigating to \"https://www.maisprogresso.com.br/passagem-de-onibus/recife-rodoviaria-pe/natal-rn/?ida=2027-02-12\", waiting until \"networkidle\"\n",
+          "checkedAt": "2026-12-06T09:17:12.007Z"
+        }
+      ]
+    },
     {
       "runAt": "2026-12-06T01:07:01.447Z",
       "mode": "live",
